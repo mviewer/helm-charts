@@ -121,7 +121,7 @@ mviewerstudio:
   image:
     repository: mviewer/mviewerstudio
     pullPolicy: IfNotPresent
-    tag: v4.3.1
+    tag: v4.4.0
   resources: {}
   podSecurityContext:
     runAsNonRoot: true
